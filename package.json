@@ -1,0 +1,23 @@
+{
+  "name": "auth-microservice",
+  "version": "1.0.0",
+  "description": "A lightweight **user management and authentication microservice** built with **Node.js, Express, and MongoDB**. It provides secure user registration, login with JWT-based authentication, role management, and protected routes. Designed to be easily integrated into larger applications or used as a standalone service.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
